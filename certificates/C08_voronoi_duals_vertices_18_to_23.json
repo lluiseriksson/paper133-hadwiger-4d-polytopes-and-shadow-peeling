@@ -1,0 +1,16 @@
+{
+  "certificate_id": "C08_voronoi_duals_vertices_18_to_23",
+  "mode": "24CELL_CONTINUUM_VORONOI_COVER",
+  "payload": {
+    "exact_continuum_cover_le_8_9": true,
+    "max_denominator": 3,
+    "pairs_verified": 144,
+    "vertex_range": [
+      18,
+      24
+    ],
+    "worst_lambda_bound": "8/9"
+  },
+  "sha256": "0f175ff45067cf08fc485bd6728979c4ffd67c39c006794c75f87c7273de0ff5",
+  "verified": true
+}

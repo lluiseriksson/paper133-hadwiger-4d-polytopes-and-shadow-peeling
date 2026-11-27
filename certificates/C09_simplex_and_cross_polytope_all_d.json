@@ -1,0 +1,23 @@
+{
+  "certificate_id": "C09_simplex_and_cross_polytope_all_d",
+  "mode": "4D_REGULAR_POLYTOPES_AND_HELLY",
+  "payload": {
+    "d_range": [
+      2,
+      12
+    ],
+    "families_verified": 11,
+    "sample_d4": {
+      "cross_polytope_c": 8,
+      "cross_polytope_opt_lambda": "3/4",
+      "cube_c": 16,
+      "d": 4,
+      "helly_diam_threshold_2_over_d": "1/2",
+      "inverted_simplex_dual_min_lambda_at_delta1": "2",
+      "simplex_c": 5,
+      "simplex_opt_lambda": "4/5"
+    }
+  },
+  "sha256": "e7b71051178de30c6accfacbc084d50a9944d2514c176240d75d5801967e726f",
+  "verified": true
+}

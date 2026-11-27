@@ -1,0 +1,14 @@
+{
+  "certificate_id": "C01_24cell_distance2_graph_alpha3",
+  "mode": "24CELL_ILLUMINATION",
+  "payload": {
+    "alpha_G2_exact": 3,
+    "edges_G2": 180,
+    "indep_triples_count": 96,
+    "pigeonhole_lower_bound_c_P24": 8,
+    "regular_degree": 15,
+    "vertices": 24
+  },
+  "sha256": "5cdba709593be3601e4301042305b931a36efa10150da46ac6ca4dbba187d4de",
+  "verified": true
+}

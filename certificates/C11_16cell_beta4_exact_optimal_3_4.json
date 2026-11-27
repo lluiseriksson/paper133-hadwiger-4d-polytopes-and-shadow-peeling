@@ -1,0 +1,13 @@
+{
+  "certificate_id": "C11_16cell_beta4_exact_optimal_3_4",
+  "mode": "4D_REGULAR_POLYTOPES_AND_HELLY",
+  "payload": {
+    "all_28_vertex_pairs_l1_dist_2": true,
+    "d": 4,
+    "exact_optimal_lambda": "3/4",
+    "illumination_number": 8,
+    "vertices": 8
+  },
+  "sha256": "7fe79e725c44e82772ea0abddf7b38392910227b2df764bb35f0484fcbb90bf6",
+  "verified": true
+}

@@ -1,0 +1,51 @@
+{
+  "certificate_id": "C16_4d_regular_polytope_classification_summary",
+  "mode": "HIGHER_D_SHADOW_PEELING_OBSTRUCTIONS",
+  "payload": {
+    "hadwiger_4d_bound": 16,
+    "polytopes": [
+      {
+        "V": 5,
+        "c": 5,
+        "compression_V_over_c": "1",
+        "lambda_bounds": [
+          "4/5",
+          "4/5"
+        ],
+        "name": "5-cell (Delta_4)"
+      },
+      {
+        "V": 8,
+        "c": 8,
+        "compression_V_over_c": "1",
+        "lambda_bounds": [
+          "3/4",
+          "3/4"
+        ],
+        "name": "16-cell (beta_4)"
+      },
+      {
+        "V": 24,
+        "c": 8,
+        "compression_V_over_c": "3",
+        "lambda_bounds": [
+          "3/4",
+          "8/9"
+        ],
+        "name": "24-cell (P_24, F_4)"
+      },
+      {
+        "V": 16,
+        "c": 16,
+        "compression_V_over_c": "1",
+        "lambda_bounds": [
+          "1/2",
+          "2/3"
+        ],
+        "name": "8-cell (C_4)"
+      }
+    ]
+  },
+  "sha256": "55b18fb110e936f76d986e9a72b4d5da70630e2b3fd3389c30add78dbdc422aa",
+  "verified": true
+}

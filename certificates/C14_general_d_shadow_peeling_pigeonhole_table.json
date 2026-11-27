@@ -1,0 +1,80 @@
+{
+  "certificate_id": "C14_general_d_shadow_peeling_pigeonhole_table",
+  "mode": "HIGHER_D_SHADOW_PEELING_OBSTRUCTIONS",
+  "payload": {
+    "table": [
+      {
+        "d": 3,
+        "min_directions_2k": 6,
+        "min_pairs_k_to_kill_d_minus_2_faces": 3
+      },
+      {
+        "d": 4,
+        "min_directions_2k": 6,
+        "min_pairs_k_to_kill_d_minus_2_faces": 3
+      },
+      {
+        "d": 5,
+        "min_directions_2k": 8,
+        "min_pairs_k_to_kill_d_minus_2_faces": 4
+      },
+      {
+        "d": 6,
+        "min_directions_2k": 8,
+        "min_pairs_k_to_kill_d_minus_2_faces": 4
+      },
+      {
+        "d": 7,
+        "min_directions_2k": 8,
+        "min_pairs_k_to_kill_d_minus_2_faces": 4
+      },
+      {
+        "d": 8,
+        "min_directions_2k": 8,
+        "min_pairs_k_to_kill_d_minus_2_faces": 4
+      },
+      {
+        "d": 9,
+        "min_directions_2k": 10,
+        "min_pairs_k_to_kill_d_minus_2_faces": 5
+      },
+      {
+        "d": 10,
+        "min_directions_2k": 10,
+        "min_pairs_k_to_kill_d_minus_2_faces": 5
+      },
+      {
+        "d": 11,
+        "min_directions_2k": 10,
+        "min_pairs_k_to_kill_d_minus_2_faces": 5
+      },
+      {
+        "d": 12,
+        "min_directions_2k": 10,
+        "min_pairs_k_to_kill_d_minus_2_faces": 5
+      },
+      {
+        "d": 13,
+        "min_directions_2k": 10,
+        "min_pairs_k_to_kill_d_minus_2_faces": 5
+      },
+      {
+        "d": 14,
+        "min_directions_2k": 10,
+        "min_pairs_k_to_kill_d_minus_2_faces": 5
+      },
+      {
+        "d": 15,
+        "min_directions_2k": 10,
+        "min_pairs_k_to_kill_d_minus_2_faces": 5
+      },
+      {
+        "d": 16,
+        "min_directions_2k": 10,
+        "min_pairs_k_to_kill_d_minus_2_faces": 5
+      }
+    ]
+  },
+  "sha256": "a26a08bb5531a9c9031a5aa78b41ee90f3b93d79cb5f4f73f70e09d1dc85623f",
+  "verified": true
+}

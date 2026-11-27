@@ -1,0 +1,17 @@
+{
+  "certificate_id": "C03_24cell_lower_bound_3_4_four_vector_dual",
+  "mode": "24CELL_ILLUMINATION",
+  "payload": {
+    "certified_lower_bound_lambda_8_P24": "3/4",
+    "dual_terms": 4,
+    "sum_normals": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "sum_weights": "1"
+  },
+  "sha256": "08692938e0e120e1496a2cf6e998c730fa92135be99defbc76509a7462136933",
+  "verified": true
+}

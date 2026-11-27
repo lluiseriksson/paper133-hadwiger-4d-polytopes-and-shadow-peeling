@@ -1,0 +1,15 @@
+{
+  "certificate_id": "C10_5cell_delta4_exact_optimal_4_5",
+  "mode": "4D_REGULAR_POLYTOPES_AND_HELLY",
+  "payload": {
+    "d": 4,
+    "exact_optimal_lambda": "4/5",
+    "face_barycenters_covered_at_4_5": 31,
+    "helly_s_diameter_threshold": "1/2",
+    "illumination_number": 5,
+    "inverted_asymmetry_d": 4,
+    "vertices": 5
+  },
+  "sha256": "2841314869e80c016223335700bf0264cb04f56522b15637cee2ae4e2d82bfb0",
+  "verified": true
+}

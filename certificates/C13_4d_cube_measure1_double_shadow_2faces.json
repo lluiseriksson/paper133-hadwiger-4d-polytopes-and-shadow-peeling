@@ -1,0 +1,13 @@
+{
+  "certificate_id": "C13_4d_cube_measure1_double_shadow_2faces",
+  "mode": "HIGHER_D_SHADOW_PEELING_OBSTRUCTIONS",
+  "payload": {
+    "hadamard_k3_surviving_2faces": 0,
+    "min_surviving_2face_area_C4": 16,
+    "min_surviving_2faces_k2_universal": 4,
+    "sign_pairs_exhaustively_checked": 6400,
+    "strict_nonzero_pairs_checked": 256
+  },
+  "sha256": "a32fd8f01ee37ec3fd6682b2d08b7b5cf72534273eefc048be5acbba10289107",
+  "verified": true
+}

@@ -1,0 +1,15 @@
+{
+  "certificate_id": "C04_24cell_face_lattice_boltyanski_closure",
+  "mode": "24CELL_ILLUMINATION",
+  "payload": {
+    "boltyanski_vertex_to_boundary_exact": true,
+    "edges": 96,
+    "euler_characteristic_4d_boundary": 0,
+    "octahedral_facets": 24,
+    "triangle_facet_incidences": 192,
+    "triangles": 96,
+    "vertices": 24
+  },
+  "sha256": "5d0dfc5bb515e3dc9e1d59d6e1a7900f27aefb6ee0b09892b4e7ce6328c51fac",
+  "verified": true
+}

@@ -1,0 +1,98 @@
+{
+  "ast_audit": {
+    "file": "verify_hadwiger_4d.py",
+    "violations": 0,
+    "zero_float_ast_clean": true
+  },
+  "certificates": [
+    {
+      "certificate_id": "C01_24cell_distance2_graph_alpha3",
+      "mode": "24CELL_ILLUMINATION",
+      "sha256": "5cdba709593be3601e4301042305b931a36efa10150da46ac6ca4dbba187d4de"
+    },
+    {
+      "certificate_id": "C02_24cell_8dir_symmetric_illumination",
+      "mode": "24CELL_ILLUMINATION",
+      "sha256": "3ae635df88f9c89c2a665b60652f1277a2789f1506f6d8e896d053331a63fccb"
+    },
+    {
+      "certificate_id": "C03_24cell_lower_bound_3_4_four_vector_dual",
+      "mode": "24CELL_ILLUMINATION",
+      "sha256": "08692938e0e120e1496a2cf6e998c730fa92135be99defbc76509a7462136933"
+    },
+    {
+      "certificate_id": "C04_24cell_face_lattice_boltyanski_closure",
+      "mode": "24CELL_ILLUMINATION",
+      "sha256": "5d0dfc5bb515e3dc9e1d59d6e1a7900f27aefb6ee0b09892b4e7ce6328c51fac"
+    },
+    {
+      "certificate_id": "C05_voronoi_duals_vertices_0_to_5",
+      "mode": "24CELL_CONTINUUM_VORONOI_COVER",
+      "sha256": "19297ae4340d2a7d6caaa0eab51013112e3c3accd9c6e4197696e6ba5bdffadf"
+    },
+    {
+      "certificate_id": "C06_voronoi_duals_vertices_6_to_11",
+      "mode": "24CELL_CONTINUUM_VORONOI_COVER",
+      "sha256": "e02d0e7b043e504d5057c8ca2c7b515298fe4f2a5125596b4ca66b0a9033ddaa"
+    },
+    {
+      "certificate_id": "C07_voronoi_duals_vertices_12_to_17",
+      "mode": "24CELL_CONTINUUM_VORONOI_COVER",
+      "sha256": "f47b2a96f71e8c97d205756d4a663194a01972d7d85d3cc216661f77b69c00ea"
+    },
+    {
+      "certificate_id": "C08_voronoi_duals_vertices_18_to_23",
+      "mode": "24CELL_CONTINUUM_VORONOI_COVER",
+      "sha256": "0f175ff45067cf08fc485bd6728979c4ffd67c39c006794c75f87c7273de0ff5"
+    },
+    {
+      "certificate_id": "C09_simplex_and_cross_polytope_all_d",
+      "mode": "4D_REGULAR_POLYTOPES_AND_HELLY",
+      "sha256": "e7b71051178de30c6accfacbc084d50a9944d2514c176240d75d5801967e726f"
+    },
+    {
+      "certificate_id": "C10_5cell_delta4_exact_optimal_4_5",
+      "mode": "4D_REGULAR_POLYTOPES_AND_HELLY",
+      "sha256": "2841314869e80c016223335700bf0264cb04f56522b15637cee2ae4e2d82bfb0"
+    },
+    {
+      "certificate_id": "C11_16cell_beta4_exact_optimal_3_4",
+      "mode": "4D_REGULAR_POLYTOPES_AND_HELLY",
+      "sha256": "7fe79e725c44e82772ea0abddf7b38392910227b2df764bb35f0484fcbb90bf6"
+    },
+    {
+      "certificate_id": "C12_8cell_cube4_exact_16_and_2_3_cover",
+      "mode": "4D_REGULAR_POLYTOPES_AND_HELLY",
+      "sha256": "30560beebf705bac2f3c6fa20f15e89c25813220bc05e514e6e3629fcf6d613e"
+    },
+    {
+      "certificate_id": "C13_4d_cube_measure1_double_shadow_2faces",
+      "mode": "HIGHER_D_SHADOW_PEELING_OBSTRUCTIONS",
+      "sha256": "a32fd8f01ee37ec3fd6682b2d08b7b5cf72534273eefc048be5acbba10289107"
+    },
+    {
+      "certificate_id": "C14_general_d_shadow_peeling_pigeonhole_table",
+      "mode": "HIGHER_D_SHADOW_PEELING_OBSTRUCTIONS",
+      "sha256": "a26a08bb5531a9c9031a5aa78b41ee90f3b93d79cb5f4f73f70e09d1dc85623f"
+    },
+    {
+      "certificate_id": "C15_john_mean_width_wallis_recurrence",
+      "mode": "HIGHER_D_SHADOW_PEELING_OBSTRUCTIONS",
+      "sha256": "6d271a1a8669182c31b779ffb672d5c583cd611aaed8f97d9dce20905dd62267"
+    },
+    {
+      "certificate_id": "C16_4d_regular_polytope_classification_summary",
+      "mode": "HIGHER_D_SHADOW_PEELING_OBSTRUCTIONS",
+      "sha256": "55b18fb110e936f76d986e9a72b4d5da70630e2b3fd3389c30add78dbdc422aa"
+    }
+  ],
+  "manifest_sha256": "451382269eb84d99d2df9285b8e11216c2a3e82a354d8fc9d533a5a7ef7bce73",
+  "modes": [
+    "24CELL_CONTINUUM_VORONOI_COVER",
+    "24CELL_ILLUMINATION",
+    "4D_REGULAR_POLYTOPES_AND_HELLY",
+    "HIGHER_D_SHADOW_PEELING_OBSTRUCTIONS"
+  ],
+  "paper": "Paper 133: Higher-Dimensional Hadwiger Covering Beyond Three Dimensions",
+  "total_certificates": 16
+}

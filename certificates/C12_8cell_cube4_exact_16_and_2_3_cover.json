@@ -1,0 +1,16 @@
+{
+  "certificate_id": "C12_8cell_cube4_exact_16_and_2_3_cover",
+  "mode": "4D_REGULAR_POLYTOPES_AND_HELLY",
+  "payload": {
+    "all_120_vertex_pairs_linf_dist_2": true,
+    "d": 4,
+    "exact_closed_optimal_lambda": "1/2",
+    "explicit_open_interior_cover_lambda": "2/3",
+    "grid_points_verified_closed_and_open": 81,
+    "illumination_number": 16,
+    "open_cover_shift_centers": "(+/-1/2)^4",
+    "vertices": 16
+  },
+  "sha256": "30560beebf705bac2f3c6fa20f15e89c25813220bc05e514e6e3629fcf6d613e",
+  "verified": true
+}

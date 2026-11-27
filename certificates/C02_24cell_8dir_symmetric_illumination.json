@@ -1,0 +1,22 @@
+{
+  "certificate_id": "C02_24cell_8dir_symmetric_illumination",
+  "mode": "24CELL_ILLUMINATION",
+  "payload": {
+    "all_24_vertices_and_boundary_illuminated": true,
+    "antipodal_pairs": 4,
+    "num_directions": 8,
+    "partition_sizes": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "worst_facet_inner_product": -1
+  },
+  "sha256": "3ae635df88f9c89c2a665b60652f1277a2789f1506f6d8e896d053331a63fccb",
+  "verified": true
+}
